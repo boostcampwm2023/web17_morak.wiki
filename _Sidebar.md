@@ -5,6 +5,9 @@
 <h1>👨🏻‍💻 Rules</h1>
   <ul>
     <li><a href="https://ttaerrim.notion.site/e55bfedb723443adb14dfa0e3910cc42?pvs=4">그라운드 룰</a></li>
+    <li><a href="https://ttaerrim.notion.site/223334009f4a4035a9eba6d584e18a4a?pvs=4">협업 전략</a></li>
+    <li><a href="https://ttaerrim.notion.site/db3fae6e91d0427f87efa2324d67ce58?pvs=4">기획서</a></li>
+    <li><a href="https://ttaerrim.notion.site/Figma-Design-cadd70e854924c5595306118e94303f6?pvs=4">디자인</a></li>
   </ul>
 <h1>🎡 Agile process</h1>
   <ul>
