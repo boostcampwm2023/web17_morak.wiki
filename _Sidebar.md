@@ -8,5 +8,5 @@
   </ul>
 <h1>🎡 Agile process</h1>
   <ul>
-    <li><a href="https://ttaerrim.notion.site/af66c77dc0f648ce9317a33a37510f24?pvs=4">개발로그</a></li>
+    <li><a href="https://ttaerrim.notion.site/af66c77dc0f648ce9317a33a37510f24?pvs=4">백로그</a></li>
   </ul>
