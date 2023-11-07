@@ -13,3 +13,8 @@
     <li><a href="https://ttaerrim.notion.site/db3fae6e91d0427f87efa2324d67ce58?pvs=4">기획서</a></li>
     <li><a href="https://ttaerrim.notion.site/Figma-Design-cadd70e854924c5595306118e94303f6?pvs=4">디자인</a></li>
   </ul>
+
+<h1>📖 Sprint</h1>
+  <ul>
+    <li><a href="https://ttaerrim.notion.site/1-9e596189b3bb47828c55a5550e45b644?pvs=4">1주차</a></li>
+  </ul>
