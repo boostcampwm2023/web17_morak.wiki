@@ -1,3 +1,7 @@
+
+<img src="https://github.com/boostcampwm2023/web17_morak/assets/77393976/d8dcac14-e4d4-4cf5-9a16-3ac58e9d5bd7" alt="morak-logo" width="150" height="150">
+
+
 # Web17 - 모락 | Morak
 
 ## 개요
