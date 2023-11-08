@@ -1,6 +1,7 @@
 <h1>📕 Home</h1>
   <ul>
     <li><a href="https://github.com/boostcampwm2023/web17_morak">메인페이지</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web17_morak/wiki/Member">팀원</a></li>
   </ul>
 <h1>👨🏻‍💻 Rules</h1>
   <ul>
