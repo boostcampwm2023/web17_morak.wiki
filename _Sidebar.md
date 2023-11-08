@@ -16,5 +16,5 @@
 
 <h1>📖 Sprint</h1>
   <ul>
-    <li><a href="https://ttaerrim.notion.site/1-9e596189b3bb47828c55a5550e45b644?pvs=4">1주차</a></li>
+    <li><a href="https://ttaerrim.notion.site/1-9e596189b3bb47828c55a5550e45b644?pvs=4">week1</a></li>
   </ul>
