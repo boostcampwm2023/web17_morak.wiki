@@ -22,3 +22,5 @@
   </ul>
 
 <a href="https://www.notion.so/ttaerrim/0d9a8bb8eafa4f9cb3034f9e3e0bccdd"><h1>📖 Daily Scrum</h1></a>
+<a href="https://www.notion.so/ttaerrim/6fdc400104e3496d9c8a462d8ad3b108?pvs=4"><h1>🪞 팀 회고 기록</h1></a>
+<a href="https://www.notion.so/ttaerrim/766d577c6e2641ef98c1006b3aa32fab"><h1>🪞 팀 회고 기록</h1></a>
