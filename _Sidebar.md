@@ -20,3 +20,5 @@
   <ul>
     <li><a href="https://ttaerrim.notion.site/1-9e596189b3bb47828c55a5550e45b644?pvs=4">week1</a></li>
   </ul>
+
+<a href="https://www.notion.so/ttaerrim/0d9a8bb8eafa4f9cb3034f9e3e0bccdd"><h1>📖 Daily Scrum</h1></a>
