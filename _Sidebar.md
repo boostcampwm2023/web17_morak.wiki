@@ -22,5 +22,5 @@
   </ul>
 
 <h1><a href="https://www.notion.so/ttaerrim/0d9a8bb8eafa4f9cb3034f9e3e0bccdd">📖 Daily Scrum</a></h1>
-<a href="https://www.notion.so/ttaerrim/6fdc400104e3496d9c8a462d8ad3b108?pvs=4"><h1>🪞 팀 회고 기록</h1></a>
-<a href="https://www.notion.so/ttaerrim/766d577c6e2641ef98c1006b3aa32fab"><h1>🪞 개인 회고 기록</h1></a>
+<h1><a href="https://www.notion.so/ttaerrim/6fdc400104e3496d9c8a462d8ad3b108?pvs=4">🪞 팀 회고 기록</a></h1>
+<h1><a href="https://www.notion.so/ttaerrim/766d577c6e2641ef98c1006b3aa32fab">🪞 개인 회고 기록</a></h1>
