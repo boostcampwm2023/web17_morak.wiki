@@ -1,21 +1,21 @@
-<h1>📕 Home</h1>
+<h1>📕 메인</h1>
   <ul>
     <li><a href="https://github.com/boostcampwm2023/web17_morak/wiki">메인페이지</a></li>
     <li><a href="https://github.com/boostcampwm2023/web17_morak/wiki/Member">팀원</a></li>
   </ul>
-<h1>👨🏻‍💻 Rules</h1>
+<h1>👨🏻‍💻 규칙</h1>
   <ul>
     <li><a href="https://ttaerrim.notion.site/e55bfedb723443adb14dfa0e3910cc42?pvs=4">그라운드 룰</a></li>
     <li><a href="https://ttaerrim.notion.site/223334009f4a4035a9eba6d584e18a4a?pvs=4">협업 전략</a></li>
     <li><a href="https://ttaerrim.notion.site/8d748a4bc5d549838cfb06831ef5fb62?pvs=4">컨벤션</a></li>
   </ul>
-<h1>🎡 Agile process</h1>
+<h1>🎡 프로젝트</h1>
   <ul>
     <li><a href="https://ttaerrim.notion.site/af66c77dc0f648ce9317a33a37510f24?pvs=4">백로그</a></li>
     <li><a href="https://ttaerrim.notion.site/Figma-Design-cadd70e854924c5595306118e94303f6?pvs=4">디자인</a></li>
   </ul>
 
-<h1>📖 Sprint</h1>
+<h1>📖 스프린트</h1>
   <ul>
     <li><a href="https://ttaerrim.notion.site/1-9e596189b3bb47828c55a5550e45b644?pvs=4">week1</a></li>
   </ul>
