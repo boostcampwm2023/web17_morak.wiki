@@ -20,9 +20,9 @@
     <li><a href="https://ttaerrim.notion.site/1-9e596189b3bb47828c55a5550e45b644?pvs=4">week1</a></li>
   </ul>
 
-<h1><a href="https://www.notion.so/ttaerrim/0d9a8bb8eafa4f9cb3034f9e3e0bccdd">📖 Daily Scrum</a></h1>
-<h1>🪞 회고</h1>
+<h1>🪞 기록 저장소</h1>
   <ul>
+    <li><a href="https://www.notion.so/ttaerrim/0d9a8bb8eafa4f9cb3034f9e3e0bccdd">데일리 스크럼</a></l1>
     <li><a href="https://www.notion.so/ttaerrim/6fdc400104e3496d9c8a462d8ad3b108?pvs=4">팀 회고 기록</a></li>
     <li><a href="https://www.notion.so/ttaerrim/766d577c6e2641ef98c1006b3aa32fab">개인 회고 기록</a></li>
   </ul>
