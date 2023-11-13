@@ -18,8 +18,8 @@
 <h1>📖 스프린트</h1>
   <ul>
     <li><a href="https://ttaerrim.notion.site/1-9e596189b3bb47828c55a5550e45b644?pvs=4">week1</a></li>
+    <li><a href="https://ttaerrim.notion.site/2-78600d9369e449ae9fa8c67dfd823dde?pvs=4">week1</a></li>
   </ul>
-
 <h1>🪞 기록 저장소</h1>
   <ul>
     <li><a href="https://ttaerrim.notion.site/0d9a8bb8eafa4f9cb3034f9e3e0bccdd?pvs=4">데일리 스크럼</a></li>
