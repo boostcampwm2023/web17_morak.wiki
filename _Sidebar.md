@@ -13,8 +13,8 @@
   <ul>
     <li><a href="https://ttaerrim.notion.site/af66c77dc0f648ce9317a33a37510f24?pvs=4">백로그</a></li>
     <li><a href="https://ttaerrim.notion.site/Figma-Design-cadd70e854924c5595306118e94303f6?pvs=4">디자인</a></li>
+    <li><a href="https://ttaerrim.notion.site/be56a4fcbd3f4fe9a6f29525b492ab0c?pvs=4">개발일지</a></li>
   </ul>
-
 <h1>📖 스프린트</h1>
   <ul>
     <li><a href="https://ttaerrim.notion.site/1-9e596189b3bb47828c55a5550e45b644?pvs=4">Week1</a></li>
