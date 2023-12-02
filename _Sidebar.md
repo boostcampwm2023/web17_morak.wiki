@@ -27,5 +27,5 @@
     <li><a href="https://ttaerrim.notion.site/0d9a8bb8eafa4f9cb3034f9e3e0bccdd?pvs=4">데일리 스크럼</a></li>
     <li><a href="https://www.notion.so/ttaerrim/6fdc400104e3496d9c8a462d8ad3b108?pvs=4">팀 회고 기록</a></li>
     <li><a href="https://www.notion.so/ttaerrim/766d577c6e2641ef98c1006b3aa32fab">개인 회고 기록</a></li>
+    <li><a href="https://ttaerrim.notion.site/d8d444459c5647738e160c87a536eede?pvs=4">일일 회고 기록</a></li>
   </ul>
-
