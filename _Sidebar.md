@@ -20,6 +20,7 @@
   <ul>
     <li><a href="https://ttaerrim.notion.site/1-9e596189b3bb47828c55a5550e45b644?pvs=4">Week1</a></li>
     <li><a href="https://ttaerrim.notion.site/2-78600d9369e449ae9fa8c67dfd823dde?pvs=4">Week2</a></li>
+    <li><a href="https://ttaerrim.notion.site/3-af3b5eafa7784189b9ac3ffa9f70d81b?pvs=4">Week3</a></li>
   </ul>
 <h1>🪞 기록 저장소</h1>
   <ul>
