@@ -8,7 +8,7 @@
     <li><a href="https://ttaerrim.notion.site/e55bfedb723443adb14dfa0e3910cc42?pvs=4">그라운드 룰</a></li>
     <li><a href="https://ttaerrim.notion.site/223334009f4a4035a9eba6d584e18a4a?pvs=4">협업 전략</a></li>
     <li><a href="https://ttaerrim.notion.site/8d748a4bc5d549838cfb06831ef5fb62?pvs=4">컨벤션</a></li>
-    <li><a href="https://ttaerrim.notion.site/51eca83a2bce4754a5f10a65a0f57384?pvs=4">기술 스택 선정 이유</a></li>
+    <li><a href="https://ttaerrim.notion.site/51eca83a2bce4754a5f10a65a0f57384?pvs=4">기술 스택</a></li>
   </ul>
 <h1>🎡 프로젝트</h1>
   <ul>
